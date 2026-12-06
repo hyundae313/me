@@ -190,8 +190,15 @@ html[data-page='personal'] body {
 }
 
 .p-portrait {
-  max-width: 268px;
+  max-width: clamp(300px, 78vw, 340px);
   margin: 0 auto clamp(28px, 6vw, 44px);
+}
+
+/* 원본이 가로형이라, 양옆만 조금 덜어내 세로 비율로 보이게 합니다. */
+.p-portrait .p-photo-frame img {
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 48% 50%;
 }
 
 .p-caret-wrap {
