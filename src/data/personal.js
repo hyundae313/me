@@ -46,6 +46,7 @@ export const me = {
         '현) H3 NETWORKS 기술총괄이사(CTO)',
         '현) 동양미래대학교 겸임교수',
         '전) UC San Diego 연구원',
+        '전) 국가핵심연구소(NCRC) 연구원',
         '전) 서울대 의대 연구원',
       ],
     },
